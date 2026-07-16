@@ -1,0 +1,537 @@
+import { useState, useEffect, useMemo, useCallback } from "react";
+import { getItemFamily, calculateRrrPoints } from "../utils/craftingHelpers";
+
+export default function useCraftingSimulator() {
+  const [items, setItems] = useState([]);
+  const [selectedItemId, setSelectedItemId] = useState(() => {
+    return localStorage.getItem("albion_selected_item_id") || "";
+  });
+  const [tier, setTier] = useState(() => {
+    const saved = localStorage.getItem("albion_tier");
+    return saved ? Number(saved) : 6;
+  });
+  const [enchantment, setEnchantment] = useState(() => {
+    const saved = localStorage.getItem("albion_enchantment");
+    return saved ? Number(saved) : 0;
+  });
+  const [familyBonuses, setFamilyBonuses] = useState(() => {
+    try {
+      const saved = localStorage.getItem("albion_family_bonuses");
+      return saved ? JSON.parse(saved) : {};
+    } catch (e) {
+      console.error("Error reading familyBonuses from localStorage", e);
+      return {};
+    }
+  });
+  const [rrrSettings, setRrrSettings] = useState(() => {
+    try {
+      const saved = localStorage.getItem("albion_rrr_settings");
+      if (saved) {
+        return JSON.parse(saved);
+      }
+    } catch (e) {
+      console.error("Error reading rrrSettings from localStorage", e);
+    }
+    return Object.fromEntries(
+      ["Lymhurst", "Martlock", "Fort Sterling", "Thetford", "Bridgewatch"].map((biome) => [
+        biome,
+        { regionQuality: 6, hoPower: 7 }
+      ]),
+    );
+  });
+  const [resourceMultipliers, setResourceMultipliers] = useState({});
+  const [journalLimits, setJournalLimits] = useState({});
+  const [plannedItems, setPlannedItems] = useState(() => {
+    try {
+      const saved = localStorage.getItem("albion_planned_items");
+      return saved ? JSON.parse(saved) : [];
+    } catch (e) {
+      console.error("Error reading plannedItems from localStorage", e);
+      return [];
+    }
+  });
+  const [acquiredResources, setAcquiredResources] = useState(() => {
+    try {
+      const saved = localStorage.getItem("albion_acquired_resources");
+      return saved ? JSON.parse(saved) : {};
+    } catch (e) {
+      console.error("Error reading acquiredResources from localStorage", e);
+      return {};
+    }
+  });
+  const [loading, setLoading] = useState(true);
+
+  const [familyToCity, setFamilyToCity] = useState({});
+  const [itemFamilies, setItemFamilies] = useState([]);
+  const [familyMapping, setFamilyMapping] = useState({});
+
+  const getLocalItemFamily = useCallback((item) => {
+    return getItemFamily(item, familyMapping);
+  }, [familyMapping]);
+
+  const sortedItems = useMemo(() => {
+    return [...items].sort((left, right) =>
+      (left.item_name || "").localeCompare(right.item_name || "", "es", {
+        sensitivity: "base",
+      }),
+    );
+  }, [items]);
+
+  const selectedItem = useMemo(() => {
+    return sortedItems.find((item) => item.item_id === selectedItemId) || null;
+  }, [selectedItemId, sortedItems]);
+
+  useEffect(() => {
+    localStorage.setItem("albion_planned_items", JSON.stringify(plannedItems));
+  }, [plannedItems]);
+
+  useEffect(() => {
+    localStorage.setItem("albion_acquired_resources", JSON.stringify(acquiredResources));
+  }, [acquiredResources]);
+
+  useEffect(() => {
+    localStorage.setItem("albion_rrr_settings", JSON.stringify(rrrSettings));
+  }, [rrrSettings]);
+
+  useEffect(() => {
+    localStorage.setItem("albion_family_bonuses", JSON.stringify(familyBonuses));
+  }, [familyBonuses]);
+
+  useEffect(() => {
+    if (selectedItemId) {
+      localStorage.setItem("albion_selected_item_id", selectedItemId);
+    }
+  }, [selectedItemId]);
+
+  useEffect(() => {
+    localStorage.setItem("albion_tier", String(tier));
+  }, [tier]);
+
+  useEffect(() => {
+    localStorage.setItem("albion_enchantment", String(enchantment));
+  }, [enchantment]);
+
+  useEffect(() => {
+    let cancelled = false;
+
+    async function loadAppData() {
+      try {
+        const [recipesResponse, multipliersResponse, journalLimitsResponse, familiesConfigResponse] =
+          await Promise.all([
+            fetch("/crafting_recipes.json"),
+            fetch("/resource_multipliers.json"),
+            fetch("/journals_fame.json"),
+            fetch("/families_config.json"),
+          ]);
+
+        if (!recipesResponse.ok || !multipliersResponse.ok || !familiesConfigResponse.ok) {
+          throw new Error("No se pudo cargar alguno de los archivos JSON");
+        }
+
+        const recipesData = await recipesResponse.json();
+        const multipliersData = await multipliersResponse.json();
+        const journalLimitsData = await journalLimitsResponse.json();
+        const familiesConfigData = await familiesConfigResponse.json();
+
+        if (!cancelled) {
+          const normalizedItems = Array.isArray(recipesData) ? recipesData : [];
+          setItems(normalizedItems);
+          setSelectedItemId((prev) => {
+            const exists = normalizedItems.some(item => item.item_id === prev);
+            return exists ? prev : (normalizedItems[0]?.item_id || "");
+          });
+
+          setResourceMultipliers(multipliersData || {});
+          setJournalLimits(journalLimitsData || {});
+
+          setFamilyToCity(familiesConfigData.familyToCity || {});
+          setItemFamilies(familiesConfigData.itemFamilies || []);
+          setFamilyMapping(familiesConfigData.familyMapping || {});
+        }
+      } catch (fetchError) {
+        console.error("Error cargando los datos de la app:", fetchError);
+      } finally {
+        if (!cancelled) {
+          setLoading(false);
+        }
+      }
+    }
+
+    loadAppData();
+
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  const calculateEntryRrr = useCallback((entry) => {
+    const family = getLocalItemFamily(entry);
+    const biome = familyToCity[family];
+    const activeBiome = ["Lymhurst", "Martlock", "Fort Sterling", "Thetford", "Bridgewatch"].includes(biome) ? biome : "Martlock";
+    
+    const setting = rrrSettings[activeBiome] || { regionQuality: 6, hoPower: 7 };
+    const regionQuality = setting.regionQuality || 1;
+    const hoPower = setting.hoPower || 1;
+
+    const basePoints = calculateRrrPoints(regionQuality, hoPower);
+    const bonoFoco = entry.usarFoco ? 59.0 : 0.0;
+    const customFamilyBonus = Number(familyBonuses[family] || 0);
+
+    const totalPoints = basePoints + bonoFoco + customFamilyBonus;
+    return totalPoints > 0 ? (totalPoints / (100.0 + totalPoints)) * 100.0 : 0;
+  }, [rrrSettings, familyBonuses, familyToCity, getLocalItemFamily]);
+
+  const rrrCalculators = useMemo(() => {
+    const biomes = ["Lymhurst", "Martlock", "Fort Sterling", "Thetford", "Bridgewatch"];
+    return biomes.map((biome) => {
+      const setting = rrrSettings[biome] || { regionQuality: 6, hoPower: 7 };
+      const regionQuality = setting.regionQuality || 1;
+      const hoPower = Number(setting.hoPower || 1);
+
+      const basePoints = calculateRrrPoints(regionQuality, hoPower);
+      const rrr = basePoints > 0 ? (basePoints / (100.0 + basePoints)) * 100.0 : 0;
+      const multiplier = rrr >= 100 ? 1 : 1 / (1 - rrr / 100);
+
+      // reconstruct structures for UI compatibility
+      const bonoCalidad = 5.0 * (regionQuality - 1);
+      let bonoPoder = 1.0;
+      for (let k = 1; k < hoPower; ++k) {
+        bonoPoder += Math.max(10.75 - k, 5.75);
+      }
+
+      return {
+        biome,
+        regionQuality,
+        hoPower,
+        bonoCalidad,
+        bonoPoder,
+        totalPoints: basePoints,
+        rrr,
+        multiplier
+      };
+    });
+  }, [rrrSettings]);
+
+  const aggregatedPlannedResources = useMemo(() => {
+    const grouped = new Map();
+
+    plannedItems.forEach((entry) => {
+      const quantity = Number(entry.quantity || 0);
+      if (quantity <= 0) {
+        return;
+      }
+
+      const lookupKey = `${entry.tier}.${entry.enchantment}`;
+      const fameMultiplier = resourceMultipliers[lookupKey] ?? 0;
+
+      const tierTag = `T${entry.tier}`;
+      const enchantTag =
+        entry.enchantment > 0
+          ? `_LEVEL${entry.enchantment}@${entry.enchantment}`
+          : "";
+
+      const rrr = calculateEntryRrr(entry);
+      const rrrFactor = rrr / 100;
+
+      const rawPrimary = Number(entry.primary_resource_quantity || 0);
+      const primaryTotal = quantity === 1 ? rawPrimary : Math.ceil(quantity * rawPrimary * (1 - rrrFactor));
+
+      const rawSecondary = Number(entry.secondary_resource_quantity || 0);
+      const secondaryTotal = quantity === 1 ? rawSecondary : Math.ceil(quantity * rawSecondary * (1 - rrrFactor));
+
+      if (primaryTotal > 0) {
+        const primaryKey = `${tierTag}_${entry.primary_resource_type}${enchantTag}`;
+        const primaryLabel = `${tierTag}_${entry.primary_resource_type}${enchantTag}`;
+
+        const current = grouped.get(primaryKey) || {
+          id: primaryKey,
+          resource: primaryLabel,
+          image_url: `https://render.albiononline.com/v1/item/${primaryLabel}.png`,
+          tier: entry.tier,
+          enchantment: entry.enchantment,
+          quantity: 0,
+          fameTotal: 0,
+        };
+
+        current.quantity += primaryTotal;
+        current.fameTotal += primaryTotal * fameMultiplier;
+        grouped.set(primaryKey, current);
+      }
+
+      if (secondaryTotal > 0 && entry.secondary_resource_type) {
+        const secondaryKey = `${tierTag}_${entry.secondary_resource_type}${enchantTag}`;
+        const secondaryLabel = `${tierTag}_${entry.secondary_resource_type}${enchantTag}`;
+
+        const current = grouped.get(secondaryKey) || {
+          id: secondaryKey,
+          resource: secondaryLabel,
+          image_url: `https://render.albiononline.com/v1/item/${secondaryLabel}.png`,
+          tier: entry.tier,
+          enchantment: entry.enchantment,
+          quantity: 0,
+          fameTotal: 0,
+        };
+
+        current.quantity += secondaryTotal;
+        current.fameTotal += secondaryTotal * fameMultiplier;
+        grouped.set(secondaryKey, current);
+      }
+    });
+
+    return [...grouped.values()].sort((left, right) => {
+      const resourceLeft = left.resource.split("_")[1] || left.resource;
+      const resourceRight = right.resource.split("_")[1] || right.resource;
+
+      const resourceComparison = resourceLeft.localeCompare(
+        resourceRight,
+        "es",
+        {
+          sensitivity: "base",
+        },
+      );
+
+      if (resourceComparison !== 0) {
+        return resourceComparison;
+      }
+
+      if (left.tier !== right.tier) {
+        return left.tier - right.tier;
+      }
+
+      return left.enchantment - right.enchantment;
+    });
+  }, [plannedItems, resourceMultipliers, calculateEntryRrr]);
+
+  const getEntryFameTotal = useCallback((entry) => {
+    const lookupKey = `${entry.tier}.${entry.enchantment}`;
+    const fameMultiplier = resourceMultipliers[lookupKey] ?? 0;
+
+    const quantity = Number(entry.quantity || 0);
+    const primaryTotal =
+      Number(entry.primary_resource_quantity || 0) * quantity;
+    const secondaryTotal =
+      Number(entry.secondary_resource_quantity || 0) * quantity;
+
+    return (primaryTotal + secondaryTotal) * fameMultiplier;
+  }, [resourceMultipliers]);
+
+  const renderImageUrl = useMemo(() => {
+    if (!selectedItem) {
+      return "";
+    }
+
+    const enchantSuffix = enchantment > 0 ? `%40${enchantment}` : "";
+    return `https://render.albiononline.com/v1/item/T${tier}_${selectedItem.item_id}${enchantSuffix}.png?quality=1`;
+  }, [enchantment, selectedItem, tier]);
+
+  function addCurrentToPlan() {
+    if (!selectedItem) {
+      return;
+    }
+
+    const nextEntry = {
+      id: crypto.randomUUID(),
+      item_id: selectedItem.item_id,
+      item_name: selectedItem.item_name,
+      tier,
+      enchantment,
+      quantity: 1,
+      primary_resource_quantity: selectedItem.primary_resource_quantity || 0,
+      primary_resource_type: selectedItem.primary_resource_type || "",
+      secondary_resource_quantity:
+        selectedItem.secondary_resource_quantity || 0,
+      secondary_resource_type: selectedItem.secondary_resource_type || "",
+      image_url: renderImageUrl,
+      category_id: selectedItem.category_id || 0,
+      subcategory_id: selectedItem.subcategory_id || 0,
+      spec_id: selectedItem.spec_id || 0,
+      usarFoco: false
+    };
+
+    setPlannedItems((current) => [nextEntry, ...current]);
+  }
+
+  function removePlannedItem(id) {
+    setPlannedItems((current) => current.filter((entry) => entry.id !== id));
+  }
+
+  function updatePlannedQuantity(id, qtyString) {
+    if (qtyString === "") {
+      setPlannedItems((current) =>
+        current.map((entry) => {
+          if (entry.id !== id) return entry;
+          return { ...entry, quantity: "" };
+        })
+      );
+      return;
+    }
+
+    const parsed = parseInt(qtyString, 10);
+    const validQty = isNaN(parsed) || parsed < 1 ? 1 : parsed;
+
+    setPlannedItems((current) =>
+      current.map((entry) => {
+        if (entry.id !== id) {
+          return entry;
+        }
+
+        return {
+          ...entry,
+          quantity: validQty,
+        };
+      }),
+    );
+  }
+
+  function togglePlannedFoco(id) {
+    setPlannedItems((current) =>
+      current.map((entry) =>
+        entry.id === id ? { ...entry, usarFoco: !entry.usarFoco } : entry
+      )
+    );
+  }
+
+  const updateAcquiredResource = useCallback((resourceId, value) => {
+    setAcquiredResources((current) => {
+      const parsed = parseInt(value, 10);
+      const validVal = isNaN(parsed) || parsed < 0 ? 0 : parsed;
+      return {
+        ...current,
+        [resourceId]: validVal,
+      };
+    });
+  }, []);
+
+  const clearAcquiredResources = useCallback(() => {
+    setAcquiredResources({});
+  }, []);
+
+  function clearPlan() {
+    setPlannedItems([]);
+    setAcquiredResources({});
+  }
+
+  function updateRrrSetting(biome, field, value) {
+    setRrrSettings((current) => ({
+      ...current,
+      [biome]: {
+        ...current[biome],
+        [field]:
+          field === "hoPower"
+            ? Math.max(0, Number(value) || 0)
+            : Number(value) || 4,
+      },
+    }));
+  }
+
+  const totalPlanFame = useMemo(() => {
+    return plannedItems.reduce((acc, entry) => {
+      const lookupKey = `${entry.tier}.${entry.enchantment ?? 0}`;
+      const multiplier = resourceMultipliers[lookupKey] ?? 0;
+
+      const baseResources =
+        Number(entry.primary_resource_quantity || 0) +
+        Number(entry.secondary_resource_quantity || 0);
+
+      const itemFame = baseResources * Number(entry.quantity || 0) * multiplier;
+
+      return acc + itemFame;
+    }, 0);
+  }, [plannedItems, resourceMultipliers]);
+
+  const filledJournalsSummary = useMemo(() => {
+    const fameByGroup = {};
+
+    const CATEGORY_KEY = {
+      1: "JOURNAL_MAGE",
+      2: "JOURNAL_HUNTER",
+      3: "JOURNAL_WARRIOR",
+    };
+
+    plannedItems.forEach((entry) => {
+      const category = CATEGORY_KEY[entry.category_id] || "UNKNOWN";
+      const tier = String(entry.tier);
+      const enchantment = entry.enchantment ?? 0;
+
+      const lookupKey = `${tier}.${enchantment}`;
+      const multiplier = resourceMultipliers[lookupKey] ?? 0;
+
+      const baseResources =
+        Number(entry.primary_resource_quantity || 0) +
+        Number(entry.secondary_resource_quantity || 0);
+
+      const itemFame = baseResources * Number(entry.quantity || 0) * multiplier;
+
+      if (itemFame <= 0) return;
+
+      if (!fameByGroup[category]) {
+        fameByGroup[category] = {};
+      }
+      if (!fameByGroup[category][tier]) {
+        fameByGroup[category][tier] = 0;
+      }
+
+      fameByGroup[category][tier] += itemFame;
+    });
+
+    const results = [];
+
+    Object.entries(fameByGroup).forEach(([category, tiers]) => {
+      Object.entries(tiers).forEach(([tier, accumulatedFame]) => {
+        const limit = journalLimits[tier] || 1;
+        const exactBooks = accumulatedFame / limit;
+        const journalId = `T${tier}_${category}_EMPTY`;
+
+        results.push({
+          category,
+          tier: Number(tier),
+          accumulatedFame,
+          fullBooks: Math.ceil(exactBooks),
+          partialPercentage: Math.round((exactBooks % 1) * 100),
+          image_url: `https://render.albiononline.com/v1/item/${journalId}.png`,
+        });
+      });
+    });
+
+    return results.sort((a, b) => {
+      if (a.category === b.category) {
+        return a.tier - b.tier;
+      }
+      return a.category.localeCompare(b.category);
+    });
+  }, [plannedItems, resourceMultipliers, journalLimits]);
+
+  return {
+    items,
+    selectedItemId,
+    setSelectedItemId,
+    tier,
+    setTier,
+    enchantment,
+    setEnchantment,
+    familyBonuses,
+    setFamilyBonuses,
+    rrrSettings,
+    plannedItems,
+    loading,
+    itemFamilies,
+    sortedItems,
+    selectedItem,
+    calculateEntryRrr,
+    rrrCalculators,
+    aggregatedPlannedResources,
+    getEntryFameTotal,
+    renderImageUrl,
+    addCurrentToPlan,
+    removePlannedItem,
+    updatePlannedQuantity,
+    togglePlannedFoco,
+    clearPlan,
+    updateRrrSetting,
+    totalPlanFame,
+    filledJournalsSummary,
+    acquiredResources,
+    updateAcquiredResource,
+    clearAcquiredResources
+  };
+}

@@ -1,0 +1,6362 @@
+[
+  {
+    "name": "T4_2H_TOOL_PICK",
+    "focus_flat": "429",
+    "enchantments": []
+  },
+  {
+    "name": "T4_2H_TOOL_PICK_AVALON",
+    "focus_flat": "429",
+    "enchantments": []
+  },
+  {
+    "name": "T4_2H_TOOL_HAMMER",
+    "focus_flat": "429",
+    "enchantments": []
+  },
+  {
+    "name": "T4_2H_TOOL_HAMMER_AVALON",
+    "focus_flat": "429",
+    "enchantments": []
+  },
+  {
+    "name": "T4_2H_TOOL_AXE",
+    "focus_flat": "429",
+    "enchantments": []
+  },
+  {
+    "name": "T4_2H_TOOL_AXE_AVALON",
+    "focus_flat": "429",
+    "enchantments": []
+  },
+  {
+    "name": "T4_2H_TOOL_SICKLE",
+    "focus_flat": "429",
+    "enchantments": []
+  },
+  {
+    "name": "T4_2H_TOOL_SICKLE_AVALON",
+    "focus_flat": "429",
+    "enchantments": []
+  },
+  {
+    "name": "T4_2H_TOOL_KNIFE",
+    "focus_flat": "429",
+    "enchantments": []
+  },
+  {
+    "name": "T4_2H_TOOL_KNIFE_AVALON",
+    "focus_flat": "429",
+    "enchantments": []
+  },
+  {
+    "name": "T4_2H_TOOL_SIEGEHAMMER",
+    "focus_flat": "858",
+    "enchantments": []
+  },
+  {
+    "name": "T4_2H_TOOL_SIEGEHAMMER_AVALON",
+    "focus_flat": "858",
+    "enchantments": []
+  },
+  {
+    "name": "T4_2H_TOOL_FISHINGROD",
+    "focus_flat": "429",
+    "enchantments": []
+  },
+  {
+    "name": "T4_2H_TOOL_FISHINGROD_AVALON",
+    "focus_flat": "429",
+    "enchantments": []
+  },
+  {
+    "name": "T4_2H_BOW",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_WARBOW",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_LONGBOW",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_LONGBOW_UNDEAD",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_LONGBOW_UNDEAD",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_BOW_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_BOW_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_BOW_KEEPER",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_BOW_KEEPER",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_BOW_AVALON",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_BOW_AVALON",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_BOW_CRYSTAL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_CROSSBOW",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_CROSSBOWLARGE",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_1HCROSSBOW",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_REPEATINGCROSSBOW_UNDEAD",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_REPEATINGCROSSBOW_UNDEAD",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_DUALCROSSBOW_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_DUALCROSSBOW_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_CROSSBOWLARGE_MORGANA",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_CROSSBOWLARGE_MORGANA",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_CROSSBOW_CANNON_AVALON",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_CROSSBOW_CANNON_AVALON",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_DUALCROSSBOW_CRYSTAL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_CURSEDSTAFF",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_CURSEDSTAFF",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_DEMONICSTAFF",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_CURSEDSTAFF_UNDEAD",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_CURSEDSTAFF_UNDEAD",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_SKULLORB_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_SKULLORB_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_CURSEDSTAFF_MORGANA",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_CURSEDSTAFF_MORGANA",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_CURSEDSTAFF_AVALON",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_CURSEDSTAFF_AVALON",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_CURSEDSTAFF_CRYSTAL",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_FIRESTAFF",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_FIRESTAFF",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_INFERNOSTAFF",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_FIRESTAFF_KEEPER",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_FIRESTAFF_KEEPER",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_FIRESTAFF_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_FIRESTAFF_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_INFERNOSTAFF_MORGANA",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_INFERNOSTAFF_MORGANA",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_FIRE_RINGPAIR_AVALON",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_FIRE_RINGPAIR_AVALON",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_FIRESTAFF_CRYSTAL",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_FROSTSTAFF",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_FROSTSTAFF",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_GLACIALSTAFF",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_FROSTSTAFF_KEEPER",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_FROSTSTAFF_KEEPER",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_ICEGAUNTLETS_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_ICEGAUNTLETS_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_ICECRYSTAL_UNDEAD",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_ICECRYSTAL_UNDEAD",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_FROSTSTAFF_AVALON",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_FROSTSTAFF_AVALON",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_FROSTSTAFF_CRYSTAL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_ARCANESTAFF",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_ARCANESTAFF",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_ENIGMATICSTAFF",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_ARCANESTAFF_UNDEAD",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_ARCANESTAFF_UNDEAD",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_ARCANESTAFF_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_ARCANESTAFF_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_ENIGMATICORB_MORGANA",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_ENIGMATICORB_MORGANA",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_ARCANE_RINGPAIR_AVALON",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_ARCANE_RINGPAIR_AVALON",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_ARCANESTAFF_CRYSTAL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_HOLYSTAFF",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_HOLYSTAFF",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_DIVINESTAFF",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_HOLYSTAFF_MORGANA",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_HOLYSTAFF_MORGANA",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_HOLYSTAFF_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_HOLYSTAFF_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_HOLYSTAFF_UNDEAD",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_HOLYSTAFF_UNDEAD",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_HOLYSTAFF_AVALON",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_HOLYSTAFF_AVALON",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_HOLYSTAFF_CRYSTAL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_NATURESTAFF",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_NATURESTAFF",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_WILDSTAFF",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_NATURESTAFF_KEEPER",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_NATURESTAFF_KEEPER",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_NATURESTAFF_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_NATURESTAFF_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_NATURESTAFF_KEEPER",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_NATURESTAFF_KEEPER",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_NATURESTAFF_AVALON",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_NATURESTAFF_AVALON",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_NATURESTAFF_CRYSTAL",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_DAGGER",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_DAGGERPAIR",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_CLAWPAIR",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_RAPIER_MORGANA",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_RAPIER_MORGANA",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_DAGGER_HELL",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_DAGGER_HELL",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_IRONGAUNTLETS_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_DUALSICKLE_UNDEAD",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_DUALSICKLE_UNDEAD",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_DAGGER_KATAR_AVALON",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_DAGGER_KATAR_AVALON",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_DAGGERPAIR_CRYSTAL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_SPEAR",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_SPEAR",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_GLAIVE",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_SPEAR_KEEPER",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_SPEAR_KEEPER",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_HARPOON_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_HARPOON_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_TRIDENT_UNDEAD",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_TRIDENT_UNDEAD",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_SPEAR_LANCE_AVALON",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_SPEAR_LANCE_AVALON",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_GLAIVE_CRYSTAL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_AXE",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_AXE",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_HALBERD",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_HALBERD_MORGANA",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_HALBERD_MORGANA",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_SCYTHE_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_SCYTHE_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_DUALAXE_KEEPER",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_DUALAXE_KEEPER",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_AXE_AVALON",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_AXE_AVALON",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_SCYTHE_CRYSTAL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_SWORD",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_CLAYMORE",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_DUALSWORD",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_SCIMITAR_MORGANA",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_SCIMITAR_MORGANA",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_CLEAVER_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_CLEAVER_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_DUALSCIMITAR_UNDEAD",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_DUALSCIMITAR_UNDEAD",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_CLAYMORE_AVALON",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_CLAYMORE_AVALON",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_SWORD_CRYSTAL",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_QUARTERSTAFF",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_IRONCLADEDSTAFF",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_DOUBLEBLADEDSTAFF",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_COMBATSTAFF_MORGANA",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_COMBATSTAFF_MORGANA",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_TWINSCYTHE_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_TWINSCYTHE_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_ROCKSTAFF_KEEPER",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_ROCKSTAFF_KEEPER",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_QUARTERSTAFF_AVALON",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_QUARTERSTAFF_AVALON",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_DOUBLEBLADEDSTAFF_CRYSTAL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_HAMMER",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_POLEHAMMER",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_HAMMER",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_HAMMER_UNDEAD",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_HAMMER_UNDEAD",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_DUALHAMMER_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_DUALHAMMER_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_RAM_KEEPER",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_RAM_KEEPER",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_HAMMER_AVALON",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_HAMMER_AVALON",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_HAMMER_CRYSTAL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_MACE",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_MACE",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_FLAIL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_ROCKMACE_KEEPER",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_ROCKMACE_KEEPER",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_MACE_HELL",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_MACE_HELL",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_MACE_MORGANA",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_MACE_MORGANA",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_DUALMACE_AVALON",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_DUALMACE_AVALON",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_MAIN_MACE_CRYSTAL",
+    "focus_flat": "1286",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "2251"
+      },
+      {
+        "level": "2",
+        "focus": "3939"
+      },
+      {
+        "level": "3",
+        "focus": "6893"
+      },
+      {
+        "level": "4",
+        "focus": "12064"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_KNUCKLES_SET1",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_KNUCKLES_SET2",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_KNUCKLES_SET3",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_KNUCKLES_KEEPER",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_KNUCKLES_KEEPER",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_KNUCKLES_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_KNUCKLES_HELL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_KNUCKLES_MORGANA",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_KNUCKLES_MORGANA",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_KNUCKLES_AVALON",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_KNUCKLES_AVALON",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  },
+  {
+    "name": "T4_2H_KNUCKLES_CRYSTAL",
+    "focus_flat": "1715",
+    "enchantments": [
+      {
+        "level": "1",
+        "focus": "3001"
+      },
+      {
+        "level": "2",
+        "focus": "5252"
+      },
+      {
+        "level": "3",
+        "focus": "9191"
+      },
+      {
+        "level": "4",
+        "focus": "16085"
+      }
+    ]
+  }
+]

@@ -1,0 +1,141 @@
+function PlannedItems({
+  plannedItems,
+  clearPlan,
+  calculateEntryRrr,
+  updatePlannedQuantity,
+  togglePlannedFoco,
+  removePlannedItem,
+  getEntryFameTotal,
+  totalPlanFame
+}) {
+  return (
+    <section className="list-panel plan-panel">
+      <div className="panel-header">
+        <div>
+          <h2>Planned Items</h2>
+        </div>
+        <div className="plan-header-actions">
+          <span className="count-pill">{plannedItems.length} added</span>
+          <button
+            type="button"
+            className="plan-clear"
+            onClick={clearPlan}
+            disabled={plannedItems.length === 0}
+          >
+            Clear List
+          </button>
+        </div>
+      </div>
+
+      {plannedItems.length === 0 ? (
+        <div className="empty-state">
+          <strong>List is empty</strong>
+          <p>Add items from the preview panel to start planning.</p>
+        </div>
+      ) : (
+        <div className="plan-list">
+          {plannedItems.map((entry) => {
+            const rrr = calculateEntryRrr(entry);
+            const rrrFactor = rrr / 100;
+
+            const rawPrimary = Number(entry.primary_resource_quantity || 0);
+            const totalPrimary =
+              entry.quantity === 1
+                ? rawPrimary
+                : Math.ceil(entry.quantity * rawPrimary * (1 - rrrFactor));
+
+            const rawSecondary = Number(entry.secondary_resource_quantity || 0);
+            const totalSecondary =
+              entry.quantity === 1
+                ? rawSecondary
+                : Math.ceil(entry.quantity * rawSecondary * (1 - rrrFactor));
+
+            return (
+              <article key={entry.id} className="plan-item">
+                <img
+                  src={entry.image_url}
+                  alt={entry.item_name}
+                  className="plan-thumb"
+                  loading="lazy"
+                />
+                <div className="plan-item-info">
+                  <strong>
+                    {entry.item_name} {entry.tier}.{entry.enchantment}
+                  </strong>
+                </div>
+                <div className="plan-item-actions">
+                  <label className="plan-quantity">
+                    <span>Quantity</span>
+                    <input
+                      type="number"
+                      min="1"
+                      step="1"
+                      value={entry.quantity}
+                      onChange={(event) =>
+                        updatePlannedQuantity(entry.id, event.target.value)
+                      }
+                      onBlur={(event) => {
+                        if (
+                          event.target.value === "" ||
+                          parseInt(event.target.value, 10) < 1
+                        ) {
+                          updatePlannedQuantity(entry.id, "1");
+                        }
+                      }}
+                    />
+                  </label>
+
+                  <label className="plan-foco-checkbox">
+                    <input
+                      type="checkbox"
+                      checked={entry.usarFoco || false}
+                      onChange={() => togglePlannedFoco(entry.id)}
+                    />
+                    <span>Focus</span>
+                  </label>
+
+                  <div className="plan-resources">
+                    <span>Resources Required ({rrr.toFixed(1)}% RRR)</span>
+                    <strong>
+                      {totalPrimary} {entry.primary_resource_type || "-"}
+                    </strong>
+                    {totalSecondary > 0 ? (
+                      <strong>
+                        {totalSecondary} {entry.secondary_resource_type || "-"}
+                      </strong>
+                    ) : null}
+                  </div>
+
+                  <div className="plan-item-fame">
+                    <span>Estimated Fame: </span>
+                    <strong>
+                      {getEntryFameTotal(entry).toLocaleString("en-US")}
+                    </strong>
+                  </div>
+                  <button
+                    type="button"
+                    className="plan-remove"
+                    onClick={() => removePlannedItem(entry.id)}
+                  >
+                    Remove
+                  </button>
+                </div>
+              </article>
+            );
+          })}
+          {totalPlanFame > 0 && (
+            <div className="fame-summary-card">
+              <h3>Fame Summary</h3>
+              <div className="fame-row">
+                <span>Total Fame:</span>
+                <strong>{totalPlanFame.toLocaleString("en-US")}</strong>
+              </div>
+            </div>
+          )}
+        </div>
+      )}
+    </section>
+  );
+}
+
+export default PlannedItems;
