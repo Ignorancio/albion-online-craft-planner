@@ -1,6 +1,18 @@
 import { useState, useEffect, useMemo, useCallback } from "react";
 import { getItemFamily, calculateRrrPoints } from "../utils/craftingHelpers";
 
+const generateUUID = () => {
+  if (typeof crypto !== "undefined" && typeof crypto.randomUUID === "function") {
+    return crypto.randomUUID();
+  }
+  // Fallback for non-secure contexts (HTTP)
+  return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (c) => {
+    const r = (Math.random() * 16) | 0;
+    const v = c === "x" ? r : (r & 0x3) | 0x8;
+    return v.toString(16);
+  });
+};
+
 export default function useCraftingSimulator() {
   const [items, setItems] = useState([]);
   const [selectedItemId, setSelectedItemId] = useState(() => {
@@ -330,7 +342,7 @@ export default function useCraftingSimulator() {
     }
 
     const nextEntry = {
-      id: crypto.randomUUID(),
+      id: generateUUID(),
       item_id: selectedItem.item_id,
       item_name: selectedItem.item_name,
       tier,
