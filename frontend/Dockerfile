@@ -1,5 +1,5 @@
 # Build Stage
-FROM node:20-alpine AS builder
+FROM node:24-alpine3.24 AS builder
 WORKDIR /app
 COPY package*.json ./
 RUN npm install
