@@ -4,6 +4,7 @@ function PlannedItems({
   calculateEntryRrr,
   updatePlannedQuantity,
   togglePlannedFoco,
+  togglePlannedCompleted,
   removePlannedItem,
   getEntryFameTotal,
   totalPlanFame
@@ -51,7 +52,14 @@ function PlannedItems({
                 : Math.ceil(entry.quantity * rawSecondary * (1 - rrrFactor));
 
             return (
-              <article key={entry.id} className="plan-item">
+              <article key={entry.id} className={`plan-item ${entry.completed ? "completed" : ""}`}>
+                <label className="plan-completed-checkbox" title="Mark as crafted / completed">
+                  <input
+                    type="checkbox"
+                    checked={entry.completed || false}
+                    onChange={() => togglePlannedCompleted(entry.id)}
+                  />
+                </label>
                 <img
                   src={entry.image_url}
                   alt={entry.item_name}
@@ -64,13 +72,14 @@ function PlannedItems({
                   </strong>
                 </div>
                 <div className="plan-item-actions">
-                  <label className="plan-quantity">
+                  <label className={`plan-quantity ${entry.completed ? "disabled" : ""}`}>
                     <span>Quantity</span>
                     <input
                       type="number"
                       min="1"
                       step="1"
                       value={entry.quantity}
+                      disabled={entry.completed}
                       onChange={(event) =>
                         updatePlannedQuantity(entry.id, event.target.value)
                       }
@@ -85,10 +94,11 @@ function PlannedItems({
                     />
                   </label>
 
-                  <label className="plan-foco-checkbox">
+                  <label className={`plan-foco-checkbox ${entry.completed ? "disabled" : ""}`}>
                     <input
                       type="checkbox"
                       checked={entry.usarFoco || false}
+                      disabled={entry.completed}
                       onChange={() => togglePlannedFoco(entry.id)}
                     />
                     <span>Focus</span>

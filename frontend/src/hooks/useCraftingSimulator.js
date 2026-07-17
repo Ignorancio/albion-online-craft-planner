@@ -228,6 +228,9 @@ export default function useCraftingSimulator() {
     const grouped = new Map();
 
     plannedItems.forEach((entry) => {
+      if (entry.completed) {
+        return;
+      }
       const quantity = Number(entry.quantity || 0);
       if (quantity <= 0) {
         return;
@@ -357,7 +360,8 @@ export default function useCraftingSimulator() {
       category_id: selectedItem.category_id || 0,
       subcategory_id: selectedItem.subcategory_id || 0,
       spec_id: selectedItem.spec_id || 0,
-      usarFoco: false
+      usarFoco: false,
+      completed: false
     };
 
     setPlannedItems((current) => [nextEntry, ...current]);
@@ -403,6 +407,14 @@ export default function useCraftingSimulator() {
     );
   }
 
+  function togglePlannedCompleted(id) {
+    setPlannedItems((current) =>
+      current.map((entry) =>
+        entry.id === id ? { ...entry, completed: !entry.completed } : entry
+      )
+    );
+  }
+
   const updateAcquiredResource = useCallback((resourceId, value) => {
     setAcquiredResources((current) => {
       const parsed = parseInt(value, 10);
@@ -438,6 +450,9 @@ export default function useCraftingSimulator() {
 
   const totalPlanFame = useMemo(() => {
     return plannedItems.reduce((acc, entry) => {
+      if (entry.completed) {
+        return acc;
+      }
       const lookupKey = `${entry.tier}.${entry.enchantment ?? 0}`;
       const multiplier = resourceMultipliers[lookupKey] ?? 0;
 
@@ -461,6 +476,9 @@ export default function useCraftingSimulator() {
     };
 
     plannedItems.forEach((entry) => {
+      if (entry.completed) {
+        return;
+      }
       const category = CATEGORY_KEY[entry.category_id] || "UNKNOWN";
       const tier = String(entry.tier);
       const enchantment = entry.enchantment ?? 0;
@@ -538,6 +556,7 @@ export default function useCraftingSimulator() {
     removePlannedItem,
     updatePlannedQuantity,
     togglePlannedFoco,
+    togglePlannedCompleted,
     clearPlan,
     updateRrrSetting,
     totalPlanFame,

@@ -29,6 +29,7 @@ function App() {
     calculateEntryRrr,
     updatePlannedQuantity,
     togglePlannedFoco,
+    togglePlannedCompleted,
     removePlannedItem,
     getEntryFameTotal,
     totalPlanFame,
@@ -73,6 +74,7 @@ function App() {
         calculateEntryRrr={calculateEntryRrr}
         updatePlannedQuantity={updatePlannedQuantity}
         togglePlannedFoco={togglePlannedFoco}
+        togglePlannedCompleted={togglePlannedCompleted}
         removePlannedItem={removePlannedItem}
         getEntryFameTotal={getEntryFameTotal}
         totalPlanFame={totalPlanFame}
