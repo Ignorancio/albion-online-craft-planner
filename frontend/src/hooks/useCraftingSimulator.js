@@ -228,9 +228,6 @@ export default function useCraftingSimulator() {
     const grouped = new Map();
 
     plannedItems.forEach((entry) => {
-      if (entry.completed) {
-        return;
-      }
       const quantity = Number(entry.quantity || 0);
       if (quantity <= 0) {
         return;
@@ -450,9 +447,6 @@ export default function useCraftingSimulator() {
 
   const totalPlanFame = useMemo(() => {
     return plannedItems.reduce((acc, entry) => {
-      if (entry.completed) {
-        return acc;
-      }
       const lookupKey = `${entry.tier}.${entry.enchantment ?? 0}`;
       const multiplier = resourceMultipliers[lookupKey] ?? 0;
 
@@ -476,9 +470,6 @@ export default function useCraftingSimulator() {
     };
 
     plannedItems.forEach((entry) => {
-      if (entry.completed) {
-        return;
-      }
       const category = CATEGORY_KEY[entry.category_id] || "UNKNOWN";
       const tier = String(entry.tier);
       const enchantment = entry.enchantment ?? 0;
