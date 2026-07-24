@@ -30,3 +30,50 @@ export function calculateRrrPoints(regionQuality, hoPower) {
   }
   return bonoCalidad + bonoPoder;
 }
+
+/**
+ * Calculates net materials needed for a single item batch (starting with 0 returned balance).
+ * Based on Albion Online crafting return mechanics (see example.py formula).
+ */
+export function calculateSingleItemNetMaterial(costoBase, cantidad, rrrFactor) {
+  if (cantidad <= 0 || costoBase <= 0) return 0;
+  if (cantidad === 1) return costoBase;
+  const devolucionPorUnidad = Math.floor(costoBase * rrrFactor);
+  return costoBase + (cantidad - 1) * Math.max(0, costoBase - devolucionPorUnidad);
+}
+
+/**
+ * Calculates net materials needed for a sequence of crafting requests of the SAME material,
+ * accounting for integer resource return per unit and carry-over returned balance between crafts.
+ * Based on Albion Online crafting return mechanics (see example.py formula).
+ */
+export function calculateNetMaterialRequirement(requests) {
+  let totalNecesario = 0;
+  let saldoPrevio = 0;
+
+  for (const req of requests) {
+    const { costoBase, cantidad, rrrFactor } = req;
+    if (cantidad <= 0 || costoBase <= 0) continue;
+
+    const devolucionPorUnidad = Math.floor(costoBase * rrrFactor);
+
+    // 1. Primera unidad usando el saldo devuelto del objeto anterior
+    const costoPrimeraUnidad = Math.max(0, costoBase - saldoPrevio);
+
+    // 2. Las unidades restantes de este mismo objeto
+    const costoUnidadesRestantes = (cantidad - 1) * Math.max(0, costoBase - devolucionPorUnidad);
+
+    // Acumular costo
+    totalNecesario += costoPrimeraUnidad + costoUnidadesRestantes;
+
+    // Guardar la devolución para el siguiente objeto
+    if (cantidad === 1) {
+      saldoPrevio = Math.max(0, saldoPrevio - costoBase) + devolucionPorUnidad;
+    } else {
+      saldoPrevio = devolucionPorUnidad;
+    }
+  }
+
+  return totalNecesario;
+}
+

@@ -1,3 +1,5 @@
+import { calculateSingleItemNetMaterial } from "../utils/craftingHelpers";
+
 function PlannedItems({
   plannedItems,
   clearPlan,
@@ -40,16 +42,18 @@ function PlannedItems({
             const rrrFactor = rrr / 100;
 
             const rawPrimary = Number(entry.primary_resource_quantity || 0);
-            const totalPrimary =
-              entry.quantity === 1
-                ? rawPrimary
-                : Math.ceil(entry.quantity * rawPrimary * (1 - rrrFactor));
+            const totalPrimary = calculateSingleItemNetMaterial(
+              rawPrimary,
+              Number(entry.quantity || 0),
+              rrrFactor
+            );
 
             const rawSecondary = Number(entry.secondary_resource_quantity || 0);
-            const totalSecondary =
-              entry.quantity === 1
-                ? rawSecondary
-                : Math.ceil(entry.quantity * rawSecondary * (1 - rrrFactor));
+            const totalSecondary = calculateSingleItemNetMaterial(
+              rawSecondary,
+              Number(entry.quantity || 0),
+              rrrFactor
+            );
 
             return (
               <article key={entry.id} className={`plan-item ${entry.completed ? "completed" : ""}`}>

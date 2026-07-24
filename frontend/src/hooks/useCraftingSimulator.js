@@ -1,5 +1,5 @@
 import { useState, useEffect, useMemo, useCallback } from "react";
-import { getItemFamily, calculateRrrPoints } from "../utils/craftingHelpers";
+import { getItemFamily, calculateRrrPoints, calculateNetMaterialRequirement } from "../utils/craftingHelpers";
 
 const generateUUID = () => {
   if (typeof crypto !== "undefined" && typeof crypto.randomUUID === "function") {
@@ -225,7 +225,7 @@ export default function useCraftingSimulator() {
   }, [rrrSettings]);
 
   const aggregatedPlannedResources = useMemo(() => {
-    const grouped = new Map();
+    const resourceRequestsMap = new Map();
 
     plannedItems.forEach((entry) => {
       const quantity = Number(entry.quantity || 0);
@@ -246,51 +246,71 @@ export default function useCraftingSimulator() {
       const rrrFactor = rrr / 100;
 
       const rawPrimary = Number(entry.primary_resource_quantity || 0);
-      const primaryTotal = quantity === 1 ? rawPrimary : Math.ceil(quantity * rawPrimary * (1 - rrrFactor));
-
-      const rawSecondary = Number(entry.secondary_resource_quantity || 0);
-      const secondaryTotal = quantity === 1 ? rawSecondary : Math.ceil(quantity * rawSecondary * (1 - rrrFactor));
-
-      if (primaryTotal > 0) {
+      if (rawPrimary > 0 && entry.primary_resource_type) {
         const primaryKey = `${tierTag}_${entry.primary_resource_type}${enchantTag}`;
-        const primaryLabel = `${tierTag}_${entry.primary_resource_type}${enchantTag}`;
-
-        const current = grouped.get(primaryKey) || {
-          id: primaryKey,
-          resource: primaryLabel,
-          image_url: `https://render.albiononline.com/v1/item/${primaryLabel}.png`,
-          tier: entry.tier,
-          enchantment: entry.enchantment,
-          quantity: 0,
-          fameTotal: 0,
-        };
-
-        current.quantity += primaryTotal;
-        current.fameTotal += primaryTotal * fameMultiplier;
-        grouped.set(primaryKey, current);
+        if (!resourceRequestsMap.has(primaryKey)) {
+          resourceRequestsMap.set(primaryKey, {
+            id: primaryKey,
+            resource: primaryKey,
+            image_url: `https://render.albiononline.com/v1/item/${primaryKey}.png`,
+            tier: entry.tier,
+            enchantment: entry.enchantment,
+            fameMultiplier,
+            requests: [],
+            grossTotalQuantity: 0,
+          });
+        }
+        const group = resourceRequestsMap.get(primaryKey);
+        group.requests.push({
+          costoBase: rawPrimary,
+          cantidad: quantity,
+          rrrFactor,
+        });
+        group.grossTotalQuantity += rawPrimary * quantity;
       }
 
-      if (secondaryTotal > 0 && entry.secondary_resource_type) {
+      const rawSecondary = Number(entry.secondary_resource_quantity || 0);
+      if (rawSecondary > 0 && entry.secondary_resource_type) {
         const secondaryKey = `${tierTag}_${entry.secondary_resource_type}${enchantTag}`;
-        const secondaryLabel = `${tierTag}_${entry.secondary_resource_type}${enchantTag}`;
-
-        const current = grouped.get(secondaryKey) || {
-          id: secondaryKey,
-          resource: secondaryLabel,
-          image_url: `https://render.albiononline.com/v1/item/${secondaryLabel}.png`,
-          tier: entry.tier,
-          enchantment: entry.enchantment,
-          quantity: 0,
-          fameTotal: 0,
-        };
-
-        current.quantity += secondaryTotal;
-        current.fameTotal += secondaryTotal * fameMultiplier;
-        grouped.set(secondaryKey, current);
+        if (!resourceRequestsMap.has(secondaryKey)) {
+          resourceRequestsMap.set(secondaryKey, {
+            id: secondaryKey,
+            resource: secondaryKey,
+            image_url: `https://render.albiononline.com/v1/item/${secondaryKey}.png`,
+            tier: entry.tier,
+            enchantment: entry.enchantment,
+            fameMultiplier,
+            requests: [],
+            grossTotalQuantity: 0,
+          });
+        }
+        const group = resourceRequestsMap.get(secondaryKey);
+        group.requests.push({
+          costoBase: rawSecondary,
+          cantidad: quantity,
+          rrrFactor,
+        });
+        group.grossTotalQuantity += rawSecondary * quantity;
       }
     });
 
-    return [...grouped.values()].sort((left, right) => {
+    const results = [];
+    resourceRequestsMap.forEach((group) => {
+      const netQuantity = calculateNetMaterialRequirement(group.requests);
+      if (netQuantity > 0) {
+        results.push({
+          id: group.id,
+          resource: group.resource,
+          image_url: group.image_url,
+          tier: group.tier,
+          enchantment: group.enchantment,
+          quantity: netQuantity,
+          fameTotal: group.grossTotalQuantity * group.fameMultiplier,
+        });
+      }
+    });
+
+    return results.sort((left, right) => {
       const resourceLeft = left.resource.split("_")[1] || left.resource;
       const resourceRight = right.resource.split("_")[1] || right.resource;
 
