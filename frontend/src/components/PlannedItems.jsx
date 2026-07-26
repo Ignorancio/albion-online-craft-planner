@@ -23,7 +23,7 @@ function PlannedItems({
 }) {
   const [isCollapsed, setIsCollapsed] = useState(false);
 
-  const renderItemCard = (entry, cssClass) => {
+  const renderItemCard = (entry) => {
     const rrr = calculateEntryRrr(entry);
     const rrrFactor = rrr / 100;
 
