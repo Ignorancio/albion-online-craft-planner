@@ -34,6 +34,7 @@ function App() {
     getEntryFameTotal,
     totalPlanFame,
     aggregatedPlannedResources,
+    aggregatedPlannedArtifacts,
     filledJournalsSummary,
     acquiredResources,
     updateAcquiredResource,
@@ -82,6 +83,7 @@ function App() {
 
       <ConsolidatedResources
         aggregatedPlannedResources={aggregatedPlannedResources}
+        aggregatedPlannedArtifacts={aggregatedPlannedArtifacts}
         filledJournalsSummary={filledJournalsSummary}
         acquiredResources={acquiredResources}
         updateAcquiredResource={updateAcquiredResource}

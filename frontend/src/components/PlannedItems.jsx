@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { calculateSingleItemNetMaterial } from "../utils/craftingHelpers";
 
 function PlannedItems({
@@ -11,14 +12,25 @@ function PlannedItems({
   getEntryFameTotal,
   totalPlanFame
 }) {
+  const [isCollapsed, setIsCollapsed] = useState(false);
+
   return (
-    <section className="list-panel plan-panel">
+    <section className={`list-panel plan-panel ${isCollapsed ? "is-collapsed" : ""}`}>
       <div className="panel-header">
-        <div>
+        <div className="panel-header-left">
           <h2>Planned Items</h2>
+          <span className="count-pill">{plannedItems.length} added</span>
         </div>
         <div className="plan-header-actions">
-          <span className="count-pill">{plannedItems.length} added</span>
+          <button
+            type="button"
+            className="collapse-btn"
+            onClick={() => setIsCollapsed(!isCollapsed)}
+            title={isCollapsed ? "Expand list" : "Minimize list"}
+          >
+            <span className="collapse-icon">{isCollapsed ? "▼" : "▲"}</span>
+            <span>{isCollapsed ? "Expand" : "Minimize"}</span>
+          </button>
           <button
             type="button"
             className="plan-clear"
@@ -30,13 +42,14 @@ function PlannedItems({
         </div>
       </div>
 
-      {plannedItems.length === 0 ? (
-        <div className="empty-state">
-          <strong>List is empty</strong>
-          <p>Add items from the preview panel to start planning.</p>
-        </div>
-      ) : (
-        <div className="plan-list">
+      {!isCollapsed && (
+        plannedItems.length === 0 ? (
+          <div className="empty-state">
+            <strong>List is empty</strong>
+            <p>Add items from the preview panel to start planning.</p>
+          </div>
+        ) : (
+          <div className="plan-list">
           {plannedItems.map((entry) => {
             const rrr = calculateEntryRrr(entry);
             const rrrFactor = rrr / 100;
@@ -118,6 +131,11 @@ function PlannedItems({
                         {totalSecondary} {entry.secondary_resource_type || "-"}
                       </strong>
                     ) : null}
+                    {entry.artifact_id ? (
+                      <strong className="plan-artifact-badge" title={entry.artifact_name || entry.artifact_id}>
+                        + {entry.quantity} {entry.artifact_name || entry.artifact_id}
+                      </strong>
+                    ) : null}
                   </div>
 
                   <div className="plan-item-fame">
@@ -147,7 +165,7 @@ function PlannedItems({
             </div>
           )}
         </div>
-      )}
+      ))}
     </section>
   );
 }

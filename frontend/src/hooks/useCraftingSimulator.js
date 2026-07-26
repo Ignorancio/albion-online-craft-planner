@@ -330,9 +330,52 @@ export default function useCraftingSimulator() {
         return left.tier - right.tier;
       }
 
-      return left.enchantment - right.enchantment;
     });
   }, [plannedItems, resourceMultipliers, calculateEntryRrr]);
+
+  const aggregatedPlannedArtifacts = useMemo(() => {
+    const artifactMap = new Map();
+    const itemLookup = new Map(items.map((i) => [i.item_id, i]));
+
+    plannedItems.forEach((entry) => {
+      const quantity = Number(entry.quantity || 0);
+      if (quantity <= 0) return;
+
+      const artifactId = entry.artifact_id || itemLookup.get(entry.item_id)?.artifact_id;
+      const artifactName = entry.artifact_name || itemLookup.get(entry.item_id)?.artifact_name || artifactId;
+
+      if (!artifactId || artifactId === "null") return;
+
+      const fullId = `T${entry.tier}_${artifactId}`;
+
+      if (!artifactMap.has(fullId)) {
+        artifactMap.set(fullId, {
+          id: fullId,
+          tier: entry.tier,
+          artifact_id: artifactId,
+          artifact_name: artifactName,
+          quantity: 0,
+          image_url: `https://render.albiononline.com/v1/item/${fullId}.png`,
+        });
+      }
+
+      const group = artifactMap.get(fullId);
+      group.quantity += quantity;
+    });
+
+    const results = Array.from(artifactMap.values());
+
+    return results.sort((a, b) => {
+      if (a.tier !== b.tier) {
+        return a.tier - b.tier;
+      }
+      return (a.artifact_name || a.artifact_id).localeCompare(
+        b.artifact_name || b.artifact_id,
+        "es",
+        { sensitivity: "base" }
+      );
+    });
+  }, [plannedItems, items]);
 
   const getEntryFameTotal = useCallback((entry) => {
     const lookupKey = `${entry.tier}.${entry.enchantment}`;
@@ -373,6 +416,8 @@ export default function useCraftingSimulator() {
       secondary_resource_quantity:
         selectedItem.secondary_resource_quantity || 0,
       secondary_resource_type: selectedItem.secondary_resource_type || "",
+      artifact_id: selectedItem.artifact_id || null,
+      artifact_name: selectedItem.artifact_name || null,
       image_url: renderImageUrl,
       category_id: selectedItem.category_id || 0,
       subcategory_id: selectedItem.subcategory_id || 0,
@@ -561,6 +606,7 @@ export default function useCraftingSimulator() {
     calculateEntryRrr,
     rrrCalculators,
     aggregatedPlannedResources,
+    aggregatedPlannedArtifacts,
     getEntryFameTotal,
     renderImageUrl,
     addCurrentToPlan,

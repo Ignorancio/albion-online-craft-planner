@@ -41,8 +41,8 @@ https://render.albiononline.com/v1/item/[TIER]_[ITEM_ID]%40[ENCHANTMENT].png?qua
 https://render.albiononline.com/v1/item/T8_PLANKS_LEVEL3@3.png
 https://render.albiononline.com/v1/item/[TIER]_[ITEM_ID]_LEVEL[ENCHANTMENT]@[ENCHANTMENT].png
 
-https://render.albiononline.com/v1/item/T6_ARTEFACT_MAIN_SWORD_CRYSTAL
 para artefactos:
+https://render.albiononline.com/v1/item/T6_ARTEFACT_MAIN_SWORD_CRYSTAL
 https://render.albiononline.com/v1/item/[TIER]_[ITEM_ID]
 
 
@@ -72,55 +72,3 @@ https://west.albion-online-data.com//api/v2/stats/prices/T7_METALBAR,T7_METALBAR
 Para llevar este proyecto desde una idea hasta una herramienta web funcional, necesitas seguir un camino estructurado en pasos lógicos de desarrollo.
 
 Aquí tienes la hoja de ruta paso a paso que debes seguir para construir tu automatizador:
-
----
-
-## Paso 1: Recolección y Modelado de Datos (El Cerebro)
-
-Antes de escribir código o diseñar la interfaz, necesitas tener los datos del juego organizados en archivos estructurados (lo ideal es usar formato **JSON**).
-
-1. **Crear el JSON de Ítems y Recetas:** Modela cada ítem que planeas craftear. Debe incluir: ID, nombre, tier, cantidad y tipo de recursos base que pide, cuánta fama base otorga y qué tipo de diario (tomo) llena.
-2. **Crear el JSON de Tomos (Diarios):** Una lista con los tipos de diarios (Herrero, Hojatero, Flechero, Embustero) y cuánta fama requiere cada uno para llenarse según su Tier (T4, T5, T6, etc.).
-3. **Modelar las Constantes de Retorno:** Guarda en tu código los porcentajes base del juego (el 15.2%, 24.8%, 43.5% y 47.7%) para poder llamarlos según el tipo de ítem.
-
----
-
-## Paso 2: Desarrollo de la Lógica Matemática (El Motor)
-
-Crea las funciones lógicas puras (en el lenguaje que elijas, por ejemplo, JavaScript). No pienses en pantallas todavía, solo en cuentas.
-
-1. **Función Calculadora de RRR:** Desarrolla la función que reciba el nivel de HO, nivel de región y si coincide con el bioma, y que te devuelva el % de retorno exacto usando las fórmulas de Zona Negra.
-2. **Función de Multiplicador de Retorno:** Aplica la fórmula de retorno infinito ($\frac{1}{1 - RRR}$) para obtener el multiplicador real de materiales.
-3. **Función Acumuladora (Loop Principal):** Crea un algoritmo que tome una lista de ítems ingresados, busque sus recetas en tus JSON, calcule sus materiales netos y su fama, y los vaya **sumando (acumulando)** en una lista final de "Totales".
-
----
-
-## Paso 3: Diseño de la Interfaz de Usuario (La Fachada)
-
-Diseña cómo se va a ver la página web en papel, Figma o directamente con HTML/CSS.
-
-1. **Bloque de Configuración Global (Top):** Coloca el interruptor (booleano) de Zona Negra. Si se activa, muestra mediante condicionales los selectores de "Nivel de HO" y "Nivel de Región". Añade aquí el campo para "Días de producción".
-2. **Bloque de Entrada Dinámica (Centro):** Diseña una fila que tenga un buscador/selector de ítem, un campo numérico para la cantidad y un checkbox para el foco. Añade un botón de "Añadir otra fila" para que el usuario pueda meter múltiples ítems distintos.
-3. **Bloque de Resultados (Bottom):** Diseña las tablas limpias donde se mostrarán los totales de recursos (Columna: Total, Columna: Diario) y la lista de tomos necesarios.
-
----
-
-## Paso 4: Conexión y Reactividad (La Unión)
-
-Une la interfaz del Paso 3 con la lógica del Paso 2. Es altamente recomendable usar un framework reactivo como **React, Vue o Svelte** para este paso, aunque puedes hacerlo con JavaScript vanilla.
-
-1. **Vincular Inputs:** Haz que cada vez que cambies el nivel de HO o agregues un ítem, esos datos se guarden en el "estado" de tu aplicación.
-2. **Gatillo de Cálculo:** Programa el botón de "Calcular" (o hazlo automático con efectos reactivos) para que tome todos los inputs de la pantalla, los pase por tu función acumuladora del Paso 2 y guarde los resultados.
-3. **Renderizar Resultados:** Haz que las tablas de resultados lean esos totales calculados y se actualicen automáticamente en la pantalla.
-
----
-
-## Paso 5: Despliegue (Lanzamiento)
-
-Una vez que todo funcione de manera local en tu computadora:
-
-1. Sube tu código a un repositorio de **GitHub**.
-2. Conéctalo a una plataforma de hosting gratuito y rápido para aplicaciones estáticas como **Vercel, Netlify o GitHub Pages**.
-3. ¡Listo! Ya tendrás tu enlace web para usarlo desde tu PC o celular mientras juegas.
-
----

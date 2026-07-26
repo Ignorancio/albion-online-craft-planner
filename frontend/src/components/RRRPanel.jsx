@@ -38,13 +38,28 @@ function RRRPanel({
     });
   }
 
+  const [isPanelCollapsed, setIsPanelCollapsed] = useState(false);
+
   return (
-    <section className="rrr-panel">
+    <section className={`rrr-panel ${isPanelCollapsed ? "is-collapsed" : ""}`}>
       <div className="panel-header">
-        <div>
+        <div className="panel-header-left">
           <h2>RRR Calculator (Black Zone)</h2>
         </div>
+        <div className="panel-header-actions">
+          <button
+            type="button"
+            className="collapse-btn"
+            onClick={() => setIsPanelCollapsed(!isPanelCollapsed)}
+            title={isPanelCollapsed ? "Expand panel" : "Minimize panel"}
+          >
+            <span className="collapse-icon">{isPanelCollapsed ? "▼" : "▲"}</span>
+            <span>{isPanelCollapsed ? "Expand" : "Minimize"}</span>
+          </button>
+        </div>
       </div>
+
+      {!isPanelCollapsed && (
 
       <div className="rrr-grid">
         {rrrCalculators.map((calculator) => (
@@ -213,6 +228,7 @@ function RRRPanel({
           </div>
         </article>
       </div>
+      )}
     </section>
   );
 }

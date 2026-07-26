@@ -127,6 +127,20 @@ function ItemPreview({
             />
             <div className="preview-meta">
               <strong>{selectedItem.item_name}</strong>
+              {selectedItem.artifact_id ? (
+                <div className="preview-artifact-info" title={selectedItem.artifact_name || selectedItem.artifact_id}>
+                  <img
+                    src={`https://render.albiononline.com/v1/item/T${tier}_${selectedItem.artifact_id}.png`}
+                    alt={selectedItem.artifact_name || selectedItem.artifact_id}
+                    className="preview-artifact-thumb"
+                    onError={(e) => {
+                      e.target.onerror = null;
+                      e.target.src = `https://render.albiononline.com/v1/item/T${tier}_${selectedItem.artifact_id}`;
+                    }}
+                  />
+                  <span>{selectedItem.artifact_name || selectedItem.artifact_id}</span>
+                </div>
+              ) : null}
             </div>
             <button
               type="button"
