@@ -193,6 +193,14 @@ export default function useCraftingSimulator() {
     return totalPoints > 0 ? (totalPoints / (100.0 + totalPoints)) * 100.0 : 0;
   }, [rrrSettings, familyBonuses, familyToCity, getLocalItemFamily]);
 
+  const getEntryCity = useCallback((entry) => {
+    const family = getLocalItemFamily(entry);
+    const biome = familyToCity[family];
+    return ["Lymhurst", "Martlock", "Fort Sterling", "Thetford", "Bridgewatch"].includes(biome)
+      ? biome
+      : "Martlock";
+  }, [familyToCity, getLocalItemFamily]);
+
   const rrrCalculators = useMemo(() => {
     const biomes = ["Lymhurst", "Martlock", "Fort Sterling", "Thetford", "Bridgewatch"];
     return biomes.map((biome) => {
@@ -604,6 +612,7 @@ export default function useCraftingSimulator() {
     sortedItems,
     selectedItem,
     calculateEntryRrr,
+    getEntryCity,
     rrrCalculators,
     aggregatedPlannedResources,
     aggregatedPlannedArtifacts,

@@ -24,7 +24,9 @@
     "Mace": "Thetford",
     "Hammer": "Fort Sterling",
     "War Gloves": "Fort Sterling",
-    "Crossbow": "Bridgewatch"
+    "Crossbow": "Bridgewatch",
+    "Off Hands": "Martlock",
+    "Sin Bono / Offhand": "Martlock"
   },
   "itemFamilies": [
     "Axe",

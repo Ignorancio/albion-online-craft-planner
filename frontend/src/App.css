@@ -2103,3 +2103,81 @@ input[type=number] {
   padding: 3px 10px;
   pointer-events: none;
 }
+
+/* Biome Grouping Sections */
+.biome-group-section {
+  margin-bottom: 20px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.015);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  padding: 16px;
+  transition: all 0.2s ease;
+}
+
+.biome-group-section.biome-lymhurst {
+  border-left: 4px solid var(--lymhurst-color);
+  background: linear-gradient(90deg, rgba(16, 185, 129, 0.03), transparent 40%);
+}
+
+.biome-group-section.biome-martlock {
+  border-left: 4px solid var(--martlock-color);
+  background: linear-gradient(90deg, rgba(59, 130, 246, 0.03), transparent 40%);
+}
+
+.biome-group-section.biome-fort-sterling {
+  border-left: 4px solid var(--fort-sterling-color);
+  background: linear-gradient(90deg, rgba(203, 213, 225, 0.03), transparent 40%);
+}
+
+.biome-group-section.biome-thetford {
+  border-left: 4px solid var(--thetford-color);
+  background: linear-gradient(90deg, rgba(168, 85, 247, 0.03), transparent 40%);
+}
+
+.biome-group-section.biome-bridgewatch {
+  border-left: 4px solid var(--bridgewatch-color);
+  background: linear-gradient(90deg, rgba(234, 179, 8, 0.03), transparent 40%);
+}
+
+.biome-group-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.biome-group-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.biome-group-icon {
+  font-size: 1.1rem;
+}
+
+.biome-group-title h3 {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.biome-group-count {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: rgba(255, 255, 255, 0.06);
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.biome-group-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}

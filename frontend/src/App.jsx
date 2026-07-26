@@ -27,6 +27,7 @@ function App() {
     plannedItems,
     clearPlan,
     calculateEntryRrr,
+    getEntryCity,
     updatePlannedQuantity,
     togglePlannedFoco,
     togglePlannedCompleted,
@@ -73,6 +74,7 @@ function App() {
         plannedItems={plannedItems}
         clearPlan={clearPlan}
         calculateEntryRrr={calculateEntryRrr}
+        getEntryCity={getEntryCity}
         updatePlannedQuantity={updatePlannedQuantity}
         togglePlannedFoco={togglePlannedFoco}
         togglePlannedCompleted={togglePlannedCompleted}
@@ -88,6 +90,7 @@ function App() {
         acquiredResources={acquiredResources}
         updateAcquiredResource={updateAcquiredResource}
         clearAcquiredResources={clearAcquiredResources}
+        getEntryCity={getEntryCity}
       />
     </main>
   );
