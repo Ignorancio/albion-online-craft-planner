@@ -6,7 +6,7 @@ services:
       dockerfile: Dockerfile
     restart: always
     ports:
-      - "8080:80"
+      - "8082:80"
     volumes:
       - shared_data:/usr/share/nginx/html/data
 

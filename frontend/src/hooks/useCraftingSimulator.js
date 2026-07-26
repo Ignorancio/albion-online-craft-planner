@@ -319,25 +319,17 @@ export default function useCraftingSimulator() {
     });
 
     return results.sort((left, right) => {
-      const resourceLeft = left.resource.split("_")[1] || left.resource;
-      const resourceRight = right.resource.split("_")[1] || right.resource;
-
-      const resourceComparison = resourceLeft.localeCompare(
-        resourceRight,
-        "es",
-        {
-          sensitivity: "base",
-        },
-      );
-
-      if (resourceComparison !== 0) {
-        return resourceComparison;
-      }
-
       if (left.tier !== right.tier) {
         return left.tier - right.tier;
       }
-
+      if (left.enchantment !== right.enchantment) {
+        return left.enchantment - right.enchantment;
+      }
+      const resourceLeft = left.resource.split("_")[1] || left.resource;
+      const resourceRight = right.resource.split("_")[1] || right.resource;
+      return resourceLeft.localeCompare(resourceRight, "es", {
+        sensitivity: "base",
+      });
     });
   }, [plannedItems, resourceMultipliers, calculateEntryRrr]);
 
@@ -374,14 +366,16 @@ export default function useCraftingSimulator() {
     const results = Array.from(artifactMap.values());
 
     return results.sort((a, b) => {
-      if (a.tier !== b.tier) {
-        return a.tier - b.tier;
+      const nameA = a.artifact_name || a.artifact_id || "";
+      const nameB = b.artifact_name || b.artifact_id || "";
+      const nameComparison = nameA.localeCompare(nameB, "es", {
+        sensitivity: "base",
+      });
+
+      if (nameComparison !== 0) {
+        return nameComparison;
       }
-      return (a.artifact_name || a.artifact_id).localeCompare(
-        b.artifact_name || b.artifact_id,
-        "es",
-        { sensitivity: "base" }
-      );
+      return a.tier - b.tier;
     });
   }, [plannedItems, items]);
 
