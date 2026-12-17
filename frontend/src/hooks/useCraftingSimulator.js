@@ -634,6 +634,7 @@ export default function useCraftingSimulator() {
         const journalId = `T${tier}_${category}_EMPTY`;
 
         results.push({
+          id: journalId,
           category,
           tier: Number(tier),
           accumulatedFame,
