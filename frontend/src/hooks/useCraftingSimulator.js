@@ -1,4 +1,4 @@
-import { useState, useEffect, useMemo, useCallback } from "react";
+import { useState, useEffect, useMemo, useCallback, useRef } from "react";
 import { getItemFamily, calculateRrrPoints, calculateNetMaterialRequirement } from "../utils/craftingHelpers";
 
 const generateUUID = () => {
@@ -72,6 +72,28 @@ export default function useCraftingSimulator() {
     }
   });
   const [loading, setLoading] = useState(true);
+  const [recentlyAddedIds, setRecentlyAddedIds] = useState([]);
+  const recentlyAddedTimerRef = useRef(null);
+
+  useEffect(() => {
+    return () => {
+      if (recentlyAddedTimerRef.current) {
+        clearTimeout(recentlyAddedTimerRef.current);
+      }
+    };
+  }, []);
+
+  const markRecentlyAdded = useCallback((entries) => {
+    const ids = entries.map((entry) => entry.id);
+    setRecentlyAddedIds(ids);
+    if (recentlyAddedTimerRef.current) {
+      clearTimeout(recentlyAddedTimerRef.current);
+    }
+    recentlyAddedTimerRef.current = setTimeout(() => {
+      setRecentlyAddedIds([]);
+      recentlyAddedTimerRef.current = null;
+    }, 2200);
+  }, []);
 
   const [familyToCity, setFamilyToCity] = useState({});
   const [itemFamilies, setItemFamilies] = useState([]);
@@ -392,47 +414,73 @@ export default function useCraftingSimulator() {
     return (primaryTotal + secondaryTotal) * fameMultiplier;
   }, [resourceMultipliers]);
 
+  const buildItemImageUrl = (itemId, targetTier, targetEnchantment) => {
+    const enchantSuffix = targetEnchantment > 0 ? `%40${targetEnchantment}` : "";
+    return `https://render.albiononline.com/v1/item/T${targetTier}_${itemId}${enchantSuffix}.png?quality=1`;
+  };
+
   const renderImageUrl = useMemo(() => {
     if (!selectedItem) {
       return "";
     }
 
-    const enchantSuffix = enchantment > 0 ? `%40${enchantment}` : "";
-    return `https://render.albiononline.com/v1/item/T${tier}_${selectedItem.item_id}${enchantSuffix}.png?quality=1`;
+    return buildItemImageUrl(selectedItem.item_id, tier, enchantment);
   }, [enchantment, selectedItem, tier]);
+
+  function createPlannedEntry(item, entryTier, entryEnchantment) {
+    return {
+      id: generateUUID(),
+      item_id: item.item_id,
+      item_name: item.item_name,
+      tier: entryTier,
+      enchantment: entryEnchantment,
+      quantity: 1,
+      primary_resource_quantity: item.primary_resource_quantity || 0,
+      primary_resource_type: item.primary_resource_type || "",
+      secondary_resource_quantity:
+        item.secondary_resource_quantity || 0,
+      secondary_resource_type: item.secondary_resource_type || "",
+      artifact_id: item.artifact_id || null,
+      artifact_name: item.artifact_name || null,
+      image_url: buildItemImageUrl(item.item_id, entryTier, entryEnchantment),
+      category_id: item.category_id || 0,
+      subcategory_id: item.subcategory_id || 0,
+      spec_id: item.spec_id || 0,
+      usarFoco: false,
+      completed: false
+    };
+  }
 
   function addCurrentToPlan() {
     if (!selectedItem) {
       return;
     }
 
-    const nextEntry = {
-      id: generateUUID(),
-      item_id: selectedItem.item_id,
-      item_name: selectedItem.item_name,
-      tier,
-      enchantment,
-      quantity: 1,
-      primary_resource_quantity: selectedItem.primary_resource_quantity || 0,
-      primary_resource_type: selectedItem.primary_resource_type || "",
-      secondary_resource_quantity:
-        selectedItem.secondary_resource_quantity || 0,
-      secondary_resource_type: selectedItem.secondary_resource_type || "",
-      artifact_id: selectedItem.artifact_id || null,
-      artifact_name: selectedItem.artifact_name || null,
-      image_url: renderImageUrl,
-      category_id: selectedItem.category_id || 0,
-      subcategory_id: selectedItem.subcategory_id || 0,
-      spec_id: selectedItem.spec_id || 0,
-      usarFoco: false,
-      completed: false
-    };
+    const newEntry = createPlannedEntry(selectedItem, tier, enchantment);
+    setPlannedItems((current) => [newEntry, ...current]);
+    markRecentlyAdded([newEntry]);
+  }
 
-    setPlannedItems((current) => [nextEntry, ...current]);
+  function addVariantsToPlan(variants) {
+    if (!selectedItem || !Array.isArray(variants) || variants.length === 0) {
+      return;
+    }
+
+    const sortedVariants = [...variants].sort((a, b) =>
+      a.tier !== b.tier ? a.tier - b.tier : a.enchantment - b.enchantment
+    );
+
+    const newEntries = sortedVariants.map(({ tier: entryTier, enchantment: entryEnchant }) =>
+      createPlannedEntry(selectedItem, entryTier, entryEnchant)
+    );
+
+    setPlannedItems((current) => [...newEntries, ...current]);
+    markRecentlyAdded(newEntries);
   }
 
   function removePlannedItem(id) {
     setPlannedItems((current) => current.filter((entry) => entry.id !== id));
+    setRecentlyAddedIds((current) => current.filter((itemId) => itemId !== id));
   }
 
   function updatePlannedQuantity(id, qtyString) {
@@ -490,6 +538,20 @@ export default function useCraftingSimulator() {
     });
   }, []);
 
+  const addAcquiredResource = useCallback((resourceId, delta) => {
+    setAcquiredResources((current) => {
+      const parsed = parseInt(delta, 10);
+      if (isNaN(parsed) || parsed <= 0) {
+        return current;
+      }
+      const existing = Number(current[resourceId] || 0);
+      return {
+        ...current,
+        [resourceId]: existing + parsed,
+      };
+    });
+  }, []);
+
   const clearAcquiredResources = useCallback(() => {
     setAcquiredResources({});
   }, []);
@@ -497,6 +559,7 @@ export default function useCraftingSimulator() {
   function clearPlan() {
     setPlannedItems([]);
     setAcquiredResources({});
+    setRecentlyAddedIds([]);
   }
 
   function updateRrrSetting(biome, field, value) {
@@ -601,6 +664,7 @@ export default function useCraftingSimulator() {
     setFamilyBonuses,
     rrrSettings,
     plannedItems,
+    recentlyAddedIds,
     loading,
     itemFamilies,
     sortedItems,
@@ -613,6 +677,7 @@ export default function useCraftingSimulator() {
     getEntryFameTotal,
     renderImageUrl,
     addCurrentToPlan,
+    addVariantsToPlan,
     removePlannedItem,
     updatePlannedQuantity,
     togglePlannedFoco,
@@ -623,6 +688,7 @@ export default function useCraftingSimulator() {
     filledJournalsSummary,
     acquiredResources,
     updateAcquiredResource,
+    addAcquiredResource,
     clearAcquiredResources
   };
 }

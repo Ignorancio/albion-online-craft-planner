@@ -1,4 +1,7 @@
-import { useState, useMemo } from "react";
+import { useState, useMemo, useRef, useEffect } from "react";
+
+const TIERS = [4, 5, 6, 7, 8];
+const ENCHANTMENTS = [0, 1, 2, 3, 4];
 
 function ItemPreview({
   sortedItems,
@@ -10,11 +13,60 @@ function ItemPreview({
   enchantment,
   setEnchantment,
   renderImageUrl,
-  addCurrentToPlan
+  addVariantsToPlan
 }) {
   const [previewFilter, setPreviewFilter] = useState("");
   const [isFocused, setIsFocused] = useState(false);
   const [isPreviewDropdownOpen, setIsPreviewDropdownOpen] = useState(false);
+  const [selectedVariants, setSelectedVariants] = useState(() => [
+    `${tier}.${enchantment}`
+  ]);
+  const [addedFeedback, setAddedFeedback] = useState(null);
+  const feedbackTimerRef = useRef(null);
+
+  useEffect(() => {
+    return () => {
+      if (feedbackTimerRef.current) {
+        clearTimeout(feedbackTimerRef.current);
+      }
+    };
+  }, []);
+
+  const toggleVariant = (targetTier, targetEnchant) => {
+    const key = `${targetTier}.${targetEnchant}`;
+    setSelectedVariants((current) => {
+      if (current.includes(key)) {
+        return current.filter((item) => item !== key);
+      }
+      return [...current, key];
+    });
+    setTier(targetTier);
+    setEnchantment(targetEnchant);
+  };
+
+  const clearSelectedVariants = () => {
+    setSelectedVariants([]);
+  };
+
+  const handleAddSelected = () => {
+    if (!selectedItem || selectedVariants.length === 0) {
+      return;
+    }
+    const parsedVariants = selectedVariants.map((key) => {
+      const [t, e] = key.split(".").map(Number);
+      return { tier: t, enchantment: e };
+    });
+    addVariantsToPlan(parsedVariants);
+
+    setAddedFeedback({ count: parsedVariants.length, key: Date.now() });
+    if (feedbackTimerRef.current) {
+      clearTimeout(feedbackTimerRef.current);
+    }
+    feedbackTimerRef.current = setTimeout(() => {
+      setAddedFeedback(null);
+      feedbackTimerRef.current = null;
+    }, 1800);
+  };
 
   const filteredPreviewItems = useMemo(() => {
     const query = previewFilter.trim().toLowerCase();
@@ -86,39 +138,63 @@ function ItemPreview({
             </div>
           </label>
 
-          <label>
-            <span>Tier</span>
-            <select
-              value={tier}
-              onChange={(event) => setTier(Number(event.target.value))}
+          <div className="variant-matrix-section">
+            <div className="variant-matrix-header">
+              <span>Tier &amp; Enchantment</span>
+              <div className="variant-matrix-actions">
+                <span className="variant-selected-count">
+                  {selectedVariants.length} selected
+                </span>
+                {selectedVariants.length > 0 && (
+                  <button
+                    type="button"
+                    className="variant-clear-btn"
+                    onClick={clearSelectedVariants}
+                    title="Clear selected tier and enchantment variants"
+                  >
+                    Clear
+                  </button>
+                )}
+              </div>
+            </div>
+            <div
+              className="variant-matrix"
+              role="group"
+              aria-label="Tier and Enchantment selection"
             >
-              {[4, 5, 6, 7, 8].map((tierOption) => (
-                <option key={tierOption} value={tierOption}>
-                  T{tierOption}
-                </option>
-              ))}
-            </select>
-          </label>
-
-          <label>
-            <span>Enchantment</span>
-            <select
-              value={enchantment}
-              onChange={(event) => setEnchantment(Number(event.target.value))}
-            >
-              {[0, 1, 2, 3, 4].map((enchantOption) => (
-                <option key={enchantOption} value={enchantOption}>
-                  {enchantOption === 0 ? "Flat" : `.${enchantOption}`}
-                </option>
-              ))}
-            </select>
-          </label>
+              {TIERS.map((t) =>
+                ENCHANTMENTS.map((e) => {
+                  const key = `${t}.${e}`;
+                  const isSelected = selectedVariants.includes(key);
+                  return (
+                    <button
+                      key={key}
+                      type="button"
+                      className={`variant-pill tier-${t} enchant-${e} ${
+                        isSelected ? "selected" : ""
+                      }`}
+                      onClick={() => toggleVariant(t, e)}
+                      aria-pressed={isSelected}
+                      title={`Tier ${t}.${e}`}
+                    >
+                      {key}
+                    </button>
+                  );
+                })
+              )}
+            </div>
+          </div>
         </div>
       </div>
 
-      <div className={`preview-card tier-${tier}`}>
+      <div className={`preview-card tier-${tier} ${addedFeedback ? "just-added" : ""}`}>
         {selectedItem ? (
           <>
+            {addedFeedback && (
+              <div key={addedFeedback.key} className="preview-added-badge" role="status">
+                ✓ +{addedFeedback.count} added to list
+              </div>
+            )}
             <img
               className="item-image"
               src={renderImageUrl}
@@ -127,6 +203,9 @@ function ItemPreview({
             />
             <div className="preview-meta">
               <strong>{selectedItem.item_name}</strong>
+              <span className="preview-variant-pill">
+                T{tier}.{enchantment}
+              </span>
               {selectedItem.artifact_id ? (
                 <div className="preview-artifact-info" title={selectedItem.artifact_name || selectedItem.artifact_id}>
                   <img
@@ -144,10 +223,17 @@ function ItemPreview({
             </div>
             <button
               type="button"
-              className="plan-button"
-              onClick={addCurrentToPlan}
+              className={`plan-button ${addedFeedback ? "is-added" : ""}`}
+              onClick={handleAddSelected}
+              disabled={selectedVariants.length === 0}
             >
-              Add to List
+              {addedFeedback
+                ? `✓ Added ${addedFeedback.count} to List!`
+                : selectedVariants.length === 0
+                  ? "Select Variants"
+                  : selectedVariants.length === 1
+                    ? `Add ${selectedVariants[0]} to List`
+                    : `Add ${selectedVariants.length} Variants to List`}
             </button>
           </>
         ) : (

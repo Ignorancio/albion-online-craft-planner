@@ -23,8 +23,9 @@ function App() {
     enchantment,
     setEnchantment,
     renderImageUrl,
-    addCurrentToPlan,
+    addVariantsToPlan,
     plannedItems,
+    recentlyAddedIds,
     clearPlan,
     calculateEntryRrr,
     getEntryCity,
@@ -39,6 +40,7 @@ function App() {
     filledJournalsSummary,
     acquiredResources,
     updateAcquiredResource,
+    addAcquiredResource,
     clearAcquiredResources,
   } = useCraftingSimulator();
 
@@ -67,11 +69,12 @@ function App() {
         enchantment={enchantment}
         setEnchantment={setEnchantment}
         renderImageUrl={renderImageUrl}
-        addCurrentToPlan={addCurrentToPlan}
+        addVariantsToPlan={addVariantsToPlan}
       />
 
       <PlannedItems
         plannedItems={plannedItems}
+        recentlyAddedIds={recentlyAddedIds}
         clearPlan={clearPlan}
         calculateEntryRrr={calculateEntryRrr}
         getEntryCity={getEntryCity}
@@ -89,6 +92,7 @@ function App() {
         filledJournalsSummary={filledJournalsSummary}
         acquiredResources={acquiredResources}
         updateAcquiredResource={updateAcquiredResource}
+        addAcquiredResource={addAcquiredResource}
         clearAcquiredResources={clearAcquiredResources}
         getEntryCity={getEntryCity}
       />

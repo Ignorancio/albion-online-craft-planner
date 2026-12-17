@@ -1,17 +1,115 @@
 import { useState, useMemo } from "react";
 
+function ResourceQuantityControl({
+  resourceId,
+  totalQuantity,
+  acquiredQty,
+  viewMode,
+  updateAcquiredResource,
+  addAcquiredResource
+}) {
+  const [addInput, setAddInput] = useState("");
+  const remaining = Math.max(0, totalQuantity - acquiredQty);
+  const parsedAdd = parseInt(addInput, 10);
+  const canAdd = !isNaN(parsedAdd) && parsedAdd > 0;
+
+  const handleAddSubmit = (e) => {
+    e.preventDefault();
+    if (!canAdd) return;
+    if (addAcquiredResource) {
+      addAcquiredResource(resourceId, parsedAdd);
+    } else if (updateAcquiredResource) {
+      updateAcquiredResource(resourceId, acquiredQty + parsedAdd);
+    }
+    setAddInput("");
+  };
+
+  if (viewMode === "remaining") {
+    return (
+      <form
+        className="material-qty-container is-remaining"
+        onSubmit={handleAddSubmit}
+      >
+        <span
+          className="qty-remaining"
+          title={`Remaining needed (${acquiredQty} / ${totalQuantity})`}
+        >
+          {remaining}
+        </span>
+        <div className="material-add-group">
+          <input
+            type="number"
+            className="material-add-input"
+            value={addInput}
+            onChange={(e) => setAddInput(e.target.value)}
+            placeholder="+0"
+            min="1"
+            step="1"
+            aria-label="Add acquired quantity"
+          />
+          <button
+            type="submit"
+            className="material-add-btn"
+            disabled={!canAdd}
+            title="Add to acquired quantity"
+          >
+            +
+          </button>
+        </div>
+      </form>
+    );
+  }
+
+  return (
+    <div className="material-qty-container">
+      <input
+        type="number"
+        className="material-acquired-input"
+        value={acquiredQty === 0 ? "" : acquiredQty}
+        onChange={(e) => {
+          const val = e.target.value;
+          updateAcquiredResource(resourceId, val === "" ? 0 : parseInt(val, 10));
+        }}
+        placeholder="0"
+        min="0"
+      />
+      <span className="qty-separator">/</span>
+      <span className="qty-total">{totalQuantity}</span>
+    </div>
+  );
+}
+
 function ConsolidatedResources({
   aggregatedPlannedResources = [],
   aggregatedPlannedArtifacts = [],
   filledJournalsSummary = [],
   acquiredResources = {},
   updateAcquiredResource,
+  addAcquiredResource,
   clearAcquiredResources
 }) {
   const [isPanelCollapsed, setIsPanelCollapsed] = useState(false);
   const [isMaterialsCollapsed, setIsMaterialsCollapsed] = useState(false);
   const [isArtifactsCollapsed, setIsArtifactsCollapsed] = useState(false);
   const [isJournalsCollapsed, setIsJournalsCollapsed] = useState(false);
+  const [viewMode, setViewMode] = useState(() => {
+    try {
+      const saved = localStorage.getItem("albion_consolidated_view_mode");
+      return saved === "remaining" ? "remaining" : "progress";
+    } catch (e) {
+      console.error("Error reading consolidated view mode from localStorage", e);
+      return "progress";
+    }
+  });
+
+  const handleViewModeChange = (mode) => {
+    setViewMode(mode);
+    try {
+      localStorage.setItem("albion_consolidated_view_mode", mode);
+    } catch (e) {
+      console.error("Error saving consolidated view mode to localStorage", e);
+    }
+  };
 
   const hasAcquiredProgress = useMemo(() => {
     return Object.values(acquiredResources).some((qty) => qty > 0);
@@ -75,6 +173,24 @@ function ConsolidatedResources({
           </span>
         </div>
         <div className="consolidated-header-actions">
+          <div className="view-mode-toggle" role="group" aria-label="Resource quantity view">
+            <button
+              type="button"
+              className={`view-mode-btn ${viewMode === "progress" ? "active" : ""}`}
+              onClick={() => handleViewModeChange("progress")}
+              title="Show acquired / total required"
+            >
+              Have / Total
+            </button>
+            <button
+              type="button"
+              className={`view-mode-btn ${viewMode === "remaining" ? "active" : ""}`}
+              onClick={() => handleViewModeChange("remaining")}
+              title="Show only remaining difference and add acquired"
+            >
+              Difference
+            </button>
+          </div>
           <button
             type="button"
             className="collapse-btn"
@@ -154,21 +270,14 @@ function ConsolidatedResources({
                                       {resource.enchantment > 0 ? `.${resource.enchantment}` : ""}
                                     </p>
                                   </div>
-                                  <div className="material-qty-container">
-                                    <input
-                                      type="number"
-                                      className="material-acquired-input"
-                                      value={acquiredQty === 0 ? "" : acquiredQty}
-                                      onChange={(e) => {
-                                        const val = e.target.value;
-                                        updateAcquiredResource(resource.id, val === "" ? 0 : parseInt(val, 10));
-                                      }}
-                                      placeholder="0"
-                                      min="0"
-                                    />
-                                    <span className="qty-separator">/</span>
-                                    <span className="qty-total">{resource.quantity}</span>
-                                  </div>
+                                  <ResourceQuantityControl
+                                    resourceId={resource.id}
+                                    totalQuantity={resource.quantity}
+                                    acquiredQty={acquiredQty}
+                                    viewMode={viewMode}
+                                    updateAcquiredResource={updateAcquiredResource}
+                                    addAcquiredResource={addAcquiredResource}
+                                  />
                                 </article>
                               );
                             })}
@@ -219,21 +328,14 @@ function ConsolidatedResources({
                               {artifact.artifact_name || artifact.artifact_id}
                             </p>
                           </div>
-                          <div className="material-qty-container">
-                            <input
-                              type="number"
-                              className="material-acquired-input"
-                              value={acquiredQty === 0 ? "" : acquiredQty}
-                              onChange={(e) => {
-                                const val = e.target.value;
-                                updateAcquiredResource(artifact.id, val === "" ? 0 : parseInt(val, 10));
-                              }}
-                              placeholder="0"
-                              min="0"
-                            />
-                            <span className="qty-separator">/</span>
-                            <span className="qty-total">{artifact.quantity}</span>
-                          </div>
+                          <ResourceQuantityControl
+                            resourceId={artifact.id}
+                            totalQuantity={artifact.quantity}
+                            acquiredQty={acquiredQty}
+                            viewMode={viewMode}
+                            updateAcquiredResource={updateAcquiredResource}
+                            addAcquiredResource={addAcquiredResource}
+                          />
                         </article>
                       );
                     })}

@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useMemo } from "react";
 import { calculateSingleItemNetMaterial } from "../utils/craftingHelpers";
 
 const BIOME_CONFIG = [
@@ -11,6 +11,7 @@ const BIOME_CONFIG = [
 
 function PlannedItems({
   plannedItems,
+  recentlyAddedIds = [],
   clearPlan,
   calculateEntryRrr,
   getEntryCity,
@@ -23,9 +24,15 @@ function PlannedItems({
 }) {
   const [isCollapsed, setIsCollapsed] = useState(false);
 
+  const recentlyAddedSet = useMemo(
+    () => new Set(recentlyAddedIds),
+    [recentlyAddedIds]
+  );
+
   const renderItemCard = (entry) => {
     const rrr = calculateEntryRrr(entry);
     const rrrFactor = rrr / 100;
+    const isNewlyAdded = recentlyAddedSet.has(entry.id);
 
     const rawPrimary = Number(entry.primary_resource_quantity || 0);
     const totalPrimary = calculateSingleItemNetMaterial(
@@ -44,7 +51,9 @@ function PlannedItems({
     return (
       <article
         key={entry.id}
-        className={`plan-item ${entry.completed ? "completed" : ""}`}
+        className={`plan-item ${entry.completed ? "completed" : ""} ${
+          isNewlyAdded ? "is-newly-added" : ""
+        }`}
       >
         <label className="plan-completed-checkbox" title="Mark as crafted / completed">
           <input
@@ -138,6 +147,11 @@ function PlannedItems({
         <div className="panel-header-left">
           <h2>Planned Items</h2>
           <span className="count-pill">{plannedItems.length} added</span>
+          {recentlyAddedIds.length > 0 && (
+            <span className="added-flash-pill">
+              +{recentlyAddedIds.length} new
+            </span>
+          )}
         </div>
         <div className="plan-header-actions">
           <button
